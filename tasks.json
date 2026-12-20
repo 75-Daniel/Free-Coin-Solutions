@@ -1,0 +1,167 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "FCS: Doctor",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "doctor"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FCS: Tests",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "test"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            },
+            "group": {
+                "kind": "test",
+                "isDefault": true
+            }
+        },
+        {
+            "label": "FCS: Demo",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "demo"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FCS: Benchmarks",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "benchmark"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FCS: Backtest 15m",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "backtest"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FCS: Verify archive loader",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "archive-check"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "shared"
+            }
+        },
+        {
+            "label": "FCS: Dashboard (paper)",
+            "type": "shell",
+            "command": ".\\scripts\\fcs.cmd",
+            "args": [
+                "board",
+                "--continuous"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}",
+                "shell": {
+                    "executable": "${env:ComSpec}",
+                    "args": [
+                        "/d",
+                        "/c"
+                    ]
+                }
+            },
+            "problemMatcher": [],
+            "presentation": {
+                "panel": "dedicated"
+            },
+            "runOptions": {
+                "instanceLimit": 1
+            }
+        }
+    ]
+}
